@@ -1,0 +1,1 @@
+Stock: AAPL, Quantity: 10, Total: 1800
